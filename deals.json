@@ -1,14 +1,7 @@
 {
-  "updated": "2026-11-29 09:34",
+  "updated": "2026-11-30 10:43",
   "note": "優惠券/新品：全台門市（含中和店）適用。限時優惠：僅限線上購物。",
   "coupons": [
-    {
-      "name": "華元 薯格格酸奶洋蔥口味 500公克",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hed/h3b/34118063915038.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Hwa-Yuan-Potato-Chips-Sour-Cream-Onion-Flavor-500-g/p/117731",
-      "category": "優惠券特價"
-    },
     {
       "name": "Curble 護脊美學椅 38.0公分 X 31.5公分 X 31.6公分 黑色",
       "price": null,
@@ -17,17 +10,17 @@
       "category": "優惠券特價"
     },
     {
-      "name": "su:m37º 活水潤澤酵能水凝霜 120毫升 + 50毫升",
+      "name": "Charmnap 女性漏尿墊 150cc 120片",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/had/hac/386020577378334.jpg",
-      "link": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/sum37-Water-full-Time-Leap-Water-Gel-Cream-120-ml-50-ml/p/681601",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hbf/hcf/436453413978142.jpg",
+      "link": "https://www.costco.com.tw/Health-Beauty/Personal-Care/Adult-Diapers-Incontinence/Charmnap-Incontinence-Pad-150-cc-120-Piece/p/159683",
       "category": "優惠券特價"
     },
     {
-      "name": "米森 C多多檸檬茶 8公克 X 21包",
+      "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h95/he8/437687066951710.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Vilson-Lemon-Green-Tea-Chia-Seed-Drink-8-g-X-21-Pack/p/158980",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h43/h8a/485340880207902.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Bottoms/AG-Mens-Modern-Jeans-Dark-Blue/p/1846554-DBL",
       "category": "優惠券特價"
     },
     {
@@ -38,24 +31,24 @@
       "category": "優惠券特價"
     },
     {
-      "name": "更多選擇",
+      "name": "Samsung 65吋 Mini LED 4K AI 量子智慧顯示器 UA65M70HAXXZW",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h36/h8d/509161086353438.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Tommy-Hilfiger-Ladies-Short-Sleeve-Polo-Shirt-Black/p/156544-BLK",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h3c/ha2/509995007410206.jpg",
+      "link": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/Samsung-65-inch-Mini-LED-4K-AI-Quantum-Smart-Monitor-UA65M70HAXXZW/p/161513",
+      "category": "優惠券特價"
+    },
+    {
+      "name": "LG 43吋 QNED AI 4K mini LED 智慧顯示器 70系列 43QNED70BTA",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h40/h1b/501514886021150.jpg",
+      "link": "https://www.costco.com.tw/Televisions-TV-Accessories/p/162235",
       "category": "優惠券特價"
     },
     {
       "name": "Curble 護脊美學椅 38.0公分 X 31.5公分 X 31.6公分 薰衣草紫",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h90/he5/346620753313822.jpg",
-      "link": "https://www.costco.com.tw/Bedding/p/1017418",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "更多選擇",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hdb/hb5/84088454381598.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Gunze-Japan-Mens-V-neck-100-Cotton-Undershirt/p/134726",
+      "link": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Throw-Pillows-Cushions/Curble-Posture-Corrector-Chair-Wider-380-cm-X-315-cm-X-316-cm-Lavender/p/1017418",
       "category": "優惠券特價"
     },
     {
@@ -66,94 +59,80 @@
       "category": "優惠券特價"
     },
     {
-      "name": "更多選擇",
+      "name": "伊萊克斯 11公斤/7公斤 極淨呵護系列 Ultimate Care 500 洗脫烘衣機 EWW1123P5WC",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/he7/hb7/449275189100574.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Gunze-Mens-Pure-Cotton-Boxer-2-Pack/p/144436",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hd9/ha4/332442479001630.jpg",
+      "link": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Electrolux-11-kg-7-kg-Ultimate-Care-500-Washer-Dryer-EWW1123P5WC/p/151339",
       "category": "優惠券特價"
     },
     {
       "name": "Curble 護脊美學椅 38.0公分 X 31.5公分 X 31.6公分 薄荷綠",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/hb9/h1f/346620753149982.jpg",
-      "link": "https://www.costco.com.tw/Bedding/p/1117418",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "更多選擇",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h24/hae/466558437228574.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Mens-Shoes/Adidas-Mens-Outdoor-Sandals-Green/p/154890-GRN",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "更多選擇",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hdd/he8/84088462344222.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Gunze-Japan-Mens-100-Cotton-Undershirt/p/134729",
+      "link": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Throw-Pillows-Cushions/Curble-Posture-Corrector-Chair-Wider-380-cm-X-315-cm-X-316-cm-Mint/p/1117418",
       "category": "優惠券特價"
     },
     {
       "name": "樂益活 男仕膠原蛋白凍 冷萃咖啡口味 40條",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/hff/hb2/116024905170974.jpg",
-      "link": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/MeridLife-Advanced-Formula-Collagen-For-Men-Cold-Brew-Coffee-Flavor-40-Pack/p/199501",
+      "link": "https://www.costco.com.tw/p/199501",
+      "category": "優惠券特價"
+    },
+    {
+      "name": "Ted Baker 真絲印花床包4件組 152公分 X 190公分",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h8a/hb6/491697864081438.jpg",
+      "link": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Sheets-Pillowcases/Ted-Baker-Silk-Printed-Duvet-4-Piece-Set-152-cm-X-190-cm/p/161326",
+      "category": "優惠券特價"
+    },
+    {
+      "name": "Jack Link's 煙燻原味牛肉乾 310公克",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h0e/h75/34958969438238.jpg",
+      "link": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Jack-Links-Original-Beef-Jerky-310-g/p/126791",
+      "category": "優惠券特價"
+    },
+    {
+      "name": "BOSCH 60公分 4系列獨立式洗碗機 SMS4ITW00X",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h79/h2a/205293596016670.jpg",
+      "link": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Dishwashers-Dish-Dryers/BOSCH-60-cm-Series-4-Freestanding-Dishwasher-SMS4ITW00X/p/143549",
+      "category": "優惠券特價"
+    },
+    {
+      "name": "K&H 寵物架高涼床 76.2公分 X 106.6公分",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hea/h94/490098165743646.jpg",
+      "link": "https://www.costco.com.tw/Household-Baby-Toys/Pet-Supplies/Pet-Toys-Accessories/KH-Pet-Cot-30-inch-X-42-inch/p/937520",
       "category": "優惠券特價"
     },
     {
       "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/had/hbe/84088371019806.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Gunze-Japan-Mens-100-Cotton-Pants/p/134723",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h9f/h97/502597254873118.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Adidas-Ladies-Hooded-Sweatshirt-Beige/p/2007627-BGE",
       "category": "優惠券特價"
     },
     {
-      "name": "美膳雅 Precision Master Pro 6.2公升 12段桌上型攪拌機 CSM-130RPCTW",
+      "name": "艾美特 居浴兩用對流式電暖器 HC12108R",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h02/h58/134584487870494.jpg",
-      "link": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Cookers-Oven-Microwaves-Food-Waste-Machine/Cuisinart-Precision-Master-Pro-62-L-Stand-Mixer-CSM-130RPCTW/p/136638",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h93/h28/174435369287710.jpg",
+      "link": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Airmate-Convection-Heater-HC12108R/p/141041",
       "category": "優惠券特價"
     },
     {
-      "name": "更多選擇",
+      "name": "伊萊克斯 45公分 極淨呵護300 安心乾系列 10人份 自動開門 獨立式洗碗機",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hd8/hd4/503697440899102.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Gunze-Mens-Thermal-Belly-Warmer-Gray/p/163777-GRY",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h42/ha4/379632219357214.jpg",
+      "link": "https://www.costco.com.tw/p/155071",
       "category": "優惠券特價"
     },
     {
-      "name": "更多選擇",
+      "name": "TCL 55吋 A400M 高階QD-Mini LED量子智能連網液晶顯示器 不含視訊盒 55A400M",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h84/h35/451293688692766.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Bottoms-Dresses/Jezebel-Ladies-Tiered-Midi-Dress-Black/p/1912121-BLK",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "更多選擇",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hd7/hc3/503697441554462.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/AS-Mens-Fleece-Crew-Neck-Long-Sleeve-Tee-Black/p/163779-BLK",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "更多選擇",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h3c/h9b/503356545826846.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Mens-Shoes/Havaianas-Mens-Flip-Flop-Black/p/1763737-BLACK",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "更多選擇",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h20/h9b/420739684466718.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/AS-Mens-Crew-Neck-Thermal-Shirt-Black/p/158907-BLK",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "更多選擇",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h6e/h85/466558441881630.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Adidas-Ladies-Outdoor-Sandals-White/p/154891-WHT",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/he5/h76/492247706468382.jpg",
+      "link": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/50-59-TVs/TCL-55-inch-Premium-QD-Mini-LED-Smart-Monitor-without-Tuner-Box-55A400M/p/161727",
       "category": "優惠券特價"
     },
     {
@@ -166,43 +145,15 @@
     {
       "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hf8/hce/502265309626398.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Pajamas/Calvin-Klein-Ladies-Lounger-Set-Black/p/156476-BLK",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h60/h90/492430001078302.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/32-Degrees-Ladies-Down-Jacket-Black/p/158599-BLK",
       "category": "優惠券特價"
     },
     {
-      "name": "更多選擇",
+      "name": "Samsung 75吋 Neo QLED 4K AI 量子智慧顯示器 QA75QN70HAXXZW",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/ha7/h2b/508719794749470.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Nakai-Mens-Anti-Slip-Indoor-Fleece-Sock-2-Pack/p/163787",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "更多選擇",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h2b/h1d/488032603275294.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Weatherproof-Vintage-Ladies-Cardigan-Blue/p/1956383-BLU",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "K&H 寵物架高涼床 76.2公分 X 106.6公分",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hea/h94/490098165743646.jpg",
-      "link": "https://www.costco.com.tw/Household-Baby-Toys/Pet-Supplies/Pet-Toys-Accessories/KH-Pet-Cot-30-inch-X-42-inch/p/937520",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "Baby趣味學習貼貼書 (第二輯) : 我會ㄅㄆㄇ、我會ABC、認識顏色、有趣形狀",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/had/hdb/87530387767326.jpg",
-      "link": "https://www.costco.com.tw/Office-School/Books/Kids-Books/Kids-Interaction-Book-Set-Book-2/p/135687",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "更多選擇",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h2b/h31/507674879492126.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Nakai-Mens-Anti-Slip-Fleece-Sock-2-Pack/p/163784",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h2e/hf4/524431971450910.jpg",
+      "link": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/Samsung-75-inch-Neo-QLED-4K-AI-Smart-Monitor-QA75QN70HAXXZW/p/161505",
       "category": "優惠券特價"
     },
     {
@@ -213,6 +164,13 @@
       "category": "優惠券特價"
     },
     {
+      "name": "更多選擇",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hcc/h07/490098052333598.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Scotch-Soda-Mens-Long-Sleeve-Fleece-Sweatshirt-Beige/p/1996450-BGE",
+      "category": "優惠券特價"
+    },
+    {
       "name": "新視紀 矯正鏡片(未滅菌) 175度 LIAM 抗藍光",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h73/hf2/378821903646750.jpg",
@@ -220,17 +178,38 @@
       "category": "優惠券特價"
     },
     {
-      "name": "世界經典童話故事套書 4冊 [ 安徒生童話 + 天方夜譚 + 世界經典童話 + 伊索寓言 ]",
+      "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/heb/h26/87953885724702.jpg",
-      "link": "https://www.costco.com.tw/Office-School/Books/Kids-Books/World-Classic-Fairy-Tales-4-Book-Andersens-Fairy-Tales-Arabian-Nights-World-Classic-Fairy-Tales-Aesops-Fables-/p/135837",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/ha2/h58/487711206834206.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Pajamas/Nautica-Ladies-Long-Sleeve-Pajamas-Set-Green/p/1956764-GRN",
       "category": "優惠券特價"
     },
     {
-      "name": "新視紀 矯正鏡片(未滅菌) 200度 ADDIE",
+      "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h34/h3f/378821659492382.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Reading-Glasses/Design-Optics-Corrective-Spectacle-Lens-Non-Sterile-200-ADDIE/p/146738",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/ha6/h44/509161263759390.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Kirkland-Signature-Unisex-Shearling-Slipper-Black/p/7771737-FY27BLK",
+      "category": "優惠券特價"
+    },
+    {
+      "name": "更多選擇",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h2f/h81/508719913762846.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/32-Degrees-Ladies-Quilted-Hooded-Jacket-Blue/p/2010460-BLU",
+      "category": "優惠券特價"
+    },
+    {
+      "name": "Youtheory DHA藻油軟膠囊 120粒",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hc0/hf0/413801229385758.jpg",
+      "link": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Youtheory-Ocean-Friendly-Omega-Softgel-120-Count/p/150569",
+      "category": "優惠券特價"
+    },
+    {
+      "name": "Looploop MFi 認證磁吸式 Lightning 充電傳輸線 USB A + USB C 2入組",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hd6/hb0/273677993934878.jpg",
+      "link": "https://www.costco.com.tw/Digital-Mobile/Mobile-Tablets/Mobile-Tablets-Accessories/Looploop-MFi-Magnetic-Lightning-Cable-Combo-USB-A-USB-C-2-Pack/p/146915",
       "category": "優惠券特價"
     },
     {
@@ -241,10 +220,10 @@
       "category": "優惠券特價"
     },
     {
-      "name": "世界經典童話故事套書 4冊 [ 世界偉人故事 + 希臘神話 + 猶太寓言 + 莎士比亞 ]",
+      "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/ha5/h80/87953894539294.jpg",
-      "link": "https://www.costco.com.tw/Office-School/Books/Kids-Books/World-Classic-Fairy-Tales-4-Book-World-Great-Person-Stories-Greek-Mythology-Jewish-Fables-Shakespeare-/p/135838",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h9d/he3/520917119729694.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Mens-Shoes/Reebok-Mens-Running-Shoes-Black/p/2037432-BLK",
       "category": "優惠券特價"
     },
     {
@@ -255,6 +234,13 @@
       "category": "優惠券特價"
     },
     {
+      "name": "Vornado 渦流空氣循環扇 STRATA 8 OMNI-TW",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hcb/h73/466198953852958.jpg",
+      "link": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Heating-Cooling/Vornado-Compact-Tower-Fan-STRATA-8-OMNI-TW/p/157119",
+      "category": "優惠券特價"
+    },
+    {
       "name": "新視紀 矯正鏡片(未滅菌) 150度 DAX",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h92/h36/378821913247774.jpg",
@@ -262,10 +248,17 @@
       "category": "優惠券特價"
     },
     {
+      "name": "更多選擇",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h80/hd5/502597259919390.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Bottoms-Dresses/Banana-Republic-Ladies-Ponte-Pants-Black/p/2010239-BLK",
+      "category": "優惠券特價"
+    },
+    {
       "name": "Thomasville 布面模塊沙發六件組",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h75/h04/383052817465374.jpg",
-      "link": "https://www.costco.com.tw/p/1783045",
+      "link": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Sofas-Sectionals/Thomasville-Fabric-Modular-Sectional-6-Piece-Set/p/1783045",
       "category": "優惠券特價"
     },
     {
@@ -273,6 +266,13 @@
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/ha5/h27/361386703814686.jpg",
       "link": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Air-Conditioners/CSPF-339-kW/Daikin-35kW-FTXV-Z-Series-Split-DC-Inverter-Air-Conditioner-with-Heater-Includes-Shipment-and-Basic-Installation/p/154036",
+      "category": "優惠券特價"
+    },
+    {
+      "name": "新視紀 矯正鏡片(未滅菌) 250度 LIAM 抗藍光",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hee/hb9/378821907644446.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Sunglasses-Eyeglasses/Reading-Glasses/Design-Optics-Corrective-Spectacle-Lens-Non-Sterile-250-LIAM-Anti-Blue-Light/p/146753",
       "category": "優惠券特價"
     },
     {
@@ -285,287 +285,295 @@
   ],
   "new_items": [
     {
-      "name": "Samsung 65吋 畫框風格 4K AI 量子智慧顯示器",
+      "name": "久世福 甘納豆 & 柿種禮盒 700公克",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h52/hd9/520916889763870.jpg",
-      "link": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/Samsung-65-inch-The-Frame-4K-AI-Smart-Monitor/p/163734",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hf6/h9f/526375987871774.jpg",
+      "link": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Kuze-Fuku-Amanatto-and-Kaki-No-Tane-Gift-Set-700-g/p/550999",
       "category": "新品上市"
     },
     {
-      "name": "KOIZUMI BLDC 雙渦輪護髮吹風機 KHD-G990",
+      "name": "HP OmniBook 5 NGAI 16吋 AI筆電 16-bp0050AU",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/he5/ha6/520192111149086.jpg",
-      "link": "https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Hair-Skin-Care-Tools/KOIZUMI-BLDC-Motor-Double-Fan-Hair-Dryer-KHD-G990/p/164159",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hff/h2b/519858706350110.jpg",
+      "link": "https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Laptops/HP-OmniBook-5-NGAI-16-inch-AI-Laptop-16-bp0050AU/p/164248",
       "category": "新品上市"
     },
     {
-      "name": "LG 65吋 QNED AI 4K Mini LED 智慧顯示器 70系列 65QNED70BTA",
+      "name": "0.05克拉 14K白K金 圓形鑽石項鍊 VS2/I",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hed/hcc/522406056689694.jpg",
-      "link": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/LG-65-inch-QNED-AI-4K-Mini-LED-Smart-TV-70-Series-65QNED70BTA/p/164792",
-      "category": "新品上市"
-    },
-    {
-      "name": "三禾 鈦炒鍋 32公分 含玻璃上蓋",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h59/ha8/504583326433310.jpg",
-      "link": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/SANHO-Titanium-Wok-32-cm-with-Glass-Lid/p/8526385",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h5f/hb5/507675134165022.jpg",
+      "link": "https://www.costco.com.tw/Jewelry-Gold/Diamond/Diamond-Necklaces/005-ctw-14kt-White-Gold-Round-Diamond-Pendant-VS2I/p/2092133",
       "category": "新品上市"
     },
     {
       "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hb3/h14/524873228353566.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Pajamas/Lucky-Brand-Ladies-Long-Sleeve-Sleepwear-2-Piece-Set-Beige/p/701260-BGE",
-      "category": "新品上市"
-    },
-    {
-      "name": "Hario V60 手沖咖啡套組",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h7f/hdd/524431997468702.jpg",
-      "link": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Coffee-Accessories-Drinkware/Hario-V60-Coffee-Server-Set/p/164533",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h20/hc0/523569932927006.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Bottoms/Tommy-Hilfiger-Mens-Pants-Dark-Blue/p/2010529-DBL",
       "category": "新品上市"
     },
     {
       "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h0d/h6b/506668956942366.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Advent-Ladies-Reversible-Sherpa-Jacket-Black/p/2010489-BLK",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hef/h99/422090958405662.jpg",
+      "link": "https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/Medicom-Vulcan-Nitrile-Gloves-150-Count-X-1-Box/p/158062",
       "category": "新品上市"
     },
     {
       "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h4d/hd6/526007354163230.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Clothing-Sets-Accessories/Licensed-Boys-Long-Sleeve-Set-12/p/149504",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h02/hc1/520917034336286.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Puma-Mens-Active-Thermal-Base-Layer-Set-2-Pack-Set-Black/p/1930280-BLK",
       "category": "新品上市"
     },
     {
       "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h4d/hd6/526007354163230.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Clothing-Sets-Accessories/Licensed-Boys-Long-Sleeve-Set-8/p/149502",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h36/hee/523569905664030.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Banana-Republic-Mens-Merino-Wool-Sweater-Brown/p/1803900-BRN",
       "category": "新品上市"
     },
     {
       "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h4d/hd6/526007354163230.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Clothing-Sets-Accessories/Licensed-Boys-Long-Sleeve-Set-6/p/149501",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h9c/h78/522406186975262.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Bottoms/Stormpack-Mens-Snow-Pant-Black/p/2185500-BLK",
       "category": "新品上市"
     },
     {
       "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h4d/hd6/526007354163230.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Clothing-Sets-Accessories/Licensed-Boys-Long-Sleeve-Set-10/p/149503",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hf4/h20/503697350361118.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Buffalo-Mens-Boxer-Briefs-5-Pack-Black/p/160716-BLK",
       "category": "新品上市"
     },
     {
       "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h12/he2/507675037204510.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Bottoms-Dresses/Hilary-Radley-Ladies-Wide-Leg-Pant/p/2010437",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/ha2/hd8/523569936465950.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/Layer-Zero-Mens-Waterproof-Ski-Jacket-Black/p/2012558-BLK",
       "category": "新品上市"
     },
     {
-      "name": "Gilman Creek 牛皮電動躺椅 棕",
+      "name": "Samsung Bespoke 21公斤滾筒洗衣機 WF21B9600KV/TW",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hb8/h8e/509995059642398.jpg",
-      "link": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Sofas-Sectionals/Gilman-Creek-Leather-Power-Recliner-Palm/p/161551",
-      "category": "新品上市"
-    },
-    {
-      "name": "更多選擇",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h4d/hd6/526007354163230.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Clothing-Sets-Accessories/Licensed-Boys-Long-Sleeve-Set-4/p/149500",
-      "category": "新品上市"
-    },
-    {
-      "name": "Gilman Creek 牛皮電動躺椅 米",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/haf/h8b/509995053613086.jpg",
-      "link": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Sofas-Sectionals/Gilman-Creek-Leather-Power-Recliner-Beige/p/161550",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h19/hd4/471660354535454.jpg",
+      "link": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-20-kg-Above/Samsung-Bespoke-21-kg-Front-Load-Washer-WF21B9600KVTW/p/161273",
       "category": "新品上市"
     },
     {
       "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hd7/hc3/503697441554462.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/AS-Mens-Fleece-Crew-Neck-Long-Sleeve-Tee-Black/p/163779-BLK",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h61/h49/520917102755870.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/32-Degrees-Mens-Lightweight-Down-Jacket-Black/p/2010523-BLK",
       "category": "新品上市"
     },
     {
       "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/he6/h60/522083775184926.jpg",
-      "link": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Pokemon-Flannel-Blanket-140-cm-X-200-cm/p/161344",
-      "category": "新品上市"
-    },
-    {
-      "name": "雙月 愛恨椒芝麵 1420公克",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hd9/h1d/520916874887198.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Groceries/Rice-Noodles/Moon-Moon-Food-Dry-Noodles-with-Spicy-Sesame-Sauce-1420-g/p/163022",
-      "category": "新品上市"
-    },
-    {
-      "name": "成真咖啡 衣索比亞咖啡豆 454公克",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hab/h65/522406027526174.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Come-True-Coffee-Three-Ethiopia-Blend-Coffee-Beans-454-g/p/164075",
-      "category": "新品上市"
-    },
-    {
-      "name": "Tryall Impact 濃縮乳清蛋白 無調味 2.5公斤",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h65/h3a/505689373769758.jpg",
-      "link": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Whey-Protein-Powder/Tryall-Impact-Whey-Protein-Concentrate-Unflavored-25-kg/p/162927",
-      "category": "新品上市"
-    },
-    {
-      "name": "樂維根 經典植物優蛋白 無額外添加糖 芝麻 2.5公斤",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hdb/h38/508720221650974.jpg",
-      "link": "https://www.costco.com.tw/Health-Beauty/Sports-Performance/Plant-Based-Protein/The-Vegan-Soy-Protein-No-Extra-Added-Sweetness-Sesame-25-kg/p/345509",
-      "category": "新品上市"
-    },
-    {
-      "name": "Dr.Reju-All 高效 PDRN 煥顏修護霜 60毫升",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h3e/h24/520192242876446.jpg",
-      "link": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/DrReju-All-Advanced-PDRN-Rejuvenating-Cream-Max-60-ml/p/258770",
-      "category": "新品上市"
-    },
-    {
-      "name": "翠菓子 小熊維尼造型餅乾桶 320公克",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h3a/h4c/526007724015646.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/TRYGOODZ-Winnie-the-Pooh-Cookie-Jar-320-g/p/821925",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h71/h82/524432111632414.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/Tommy-Hilfiger-Mens-Short-Puffer-Jacket-Gray/p/2010528-GRY",
       "category": "新品上市"
     },
     {
       "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h60/h03/507675056963614.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Tommy-Hilfiger-Mens-Crew-Neck-Sweater-Light-Blue/p/2010516-LBL",
-      "category": "新品上市"
-    },
-    {
-      "name": "Peanuts 經典卡通舒適毯 152公分 X 177公分",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h79/h3f/504583002882078.jpg",
-      "link": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Pillows-Comforters-Blankets/Peanuts-Licensed-Velvetloft-Blanket-152-cm-X-177-cm/p/1909196",
-      "category": "新品上市"
-    },
-    {
-      "name": "Garden Grow 100% 桑葚汁 (非濃縮還原) 1公升 X 4入",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h1b/h97/522083779182622.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Drinks/Beverages-Juice/Garden-Grow-100-Mulberry-Juice-NFC-1-L-X-4-Pack/p/161697",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hdc/h82/118957154566174.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/32-Degrees-Mens-Heat-Pants-2-Pack-Black/p/1307819-BLK",
       "category": "新品上市"
     },
     {
       "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hdd/h11/508720177283102.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/New-Year-Dishes/Pre-Order-Lao-Xie-Zhen-Frozen-Lunar-New-Year-8-Dishes-Set/p/276388",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h91/h3c/520917112586270.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/Nautica-Mens-Insulated-Jacket-Black/p/2012217-BLK",
       "category": "新品上市"
     },
     {
       "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h6b/h18/492430121533470.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Tommy-Hilfiger-Ladies-Softshell-Jacket/p/2010452",
-      "category": "新品上市"
-    },
-    {
-      "name": "Art Is Coffee 娜玲瓏精選咖啡豆 907公克",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h04/hfc/522406194085918.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Drinks/Coffee/Art-Is-Coffee-Narino-Coffee-Bean-907-g/p/333620",
-      "category": "新品上市"
-    },
-    {
-      "name": "1896 特級初榨橄欖油 1公升",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h84/h5b/505689773670430.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/1896-Extra-Virgin-Olive-Oil-1-L/p/8591878",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/he6/h35/522405968576542.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Coats-Jackets/Gerry-Kids-Puffer-Jacket-Blue/p/1614511-BLU",
       "category": "新品上市"
     },
     {
       "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hdb/h16/489126737575966.jpg",
-      "link": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Bottles/Blender-Bottle-Stainless-Steel-Shaker-740-ml-X-2-Piece-Set/p/2051529",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h16/h2f/522405744148510.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/Weatherproof-Mens-Ultra-Tech-Double-Zip-Water-Repellent-Hooded-Jacket-Brown/p/1311004-BRN1",
       "category": "新品上市"
     },
     {
-      "name": "聯華 復古歡樂箱 20入/755公克",
+      "name": "膳魔師 KOS系列 不鏽鋼雙耳湯鍋 32公分 含玻璃上蓋 & 不鏽鋼湯勺",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h1f/h6d/522084103389214.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Lian-Hwa-Retro-Joyous-Collection-20-Pack-755-g/p/886607",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/ha5/ha5/502597101879326.jpg",
+      "link": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/Thermos-KOS-Stainless-Steel-Stock-Pot-32-cm-with-Glass-Lid-and-Stainless-Steel-Ladle/p/163436",
       "category": "新品上市"
     },
     {
-      "name": "Wonder Time 每日堅果 30公克 X 30入",
+      "name": "Adidas 遮陽帽",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h06/hb8/522215712784414.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Wonder-Time-Daily-Nuts-30-g-X-30-Count/p/268168",
-      "category": "新品上市"
-    },
-    {
-      "name": "格力高 Cream Collon 捲心酥 草莓牛奶風味 377.5公克",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/he1/h38/522083844849694.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Glico-Cream-Collon-Strawberry-Milk-Flavor-3775-g/p/163521",
-      "category": "新品上市"
-    },
-    {
-      "name": "Charmin 超柔捲筒衛生紙 197張 X 30卷",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h5a/hd3/503356581675038.jpg",
-      "link": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Toilet-Paper-Paper-Towels/Charmin-Ultra-Soft-Bath-Tissue-197-Sheet-X-30-Roll/p/2048748",
-      "category": "新品上市"
-    },
-    {
-      "name": "明治 Galbo 巧酥可可球PARTY組 38公克 X 10包",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h2b/h03/505969143054366.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/Meiji-Galbo-Cocoa-Product-Party-Pack-38-g-X-10-Pack/p/441684",
-      "category": "新品上市"
-    },
-    {
-      "name": "好自在 熊抱散熱安睡褲 24片",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h38/h75/466558421401630.jpg",
-      "link": "https://www.costco.com.tw/Health-Beauty/Personal-Care/Feminine-Care/Whisper-Super-Premium-Pants-24-Piece/p/152953",
-      "category": "新品上市"
-    },
-    {
-      "name": "鮮一杯 烤地瓜拿鐵 20公克 X 50入",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h0e/h51/522406022578206.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/Onefreshcup-Sweet-Potato-Latte-20-g-X-50-Count/p/163983",
-      "category": "新品上市"
-    },
-    {
-      "name": "Neoflam Steam+ 陶瓷塗層雙耳四格多功能煎鍋 27公分 含蓋",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h17/ha3/523257675087902.jpg",
-      "link": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Cookware-Cutlery-Cutting-Boards/Neoflam-Steam-Plus-Ceramic-Two-Handle-Frying-Pan-with-4-Cooking-Holes-27-cm-with-Lid/p/164733",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h9c/hb7/523569462312990.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Unisex-Clothing/Adidas-Bucket-Hat/p/1307681",
       "category": "新品上市"
     },
     {
       "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hd2/hac/522406199689246.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Sanrio-Ladies-Plush-Indoor-Slippers/p/8528535",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h58/hbc/526375730053150.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Bottoms/Banana-Republic-Mens-5-Pocket-Pants-Gray/p/2013907-GRY",
+      "category": "新品上市"
+    },
+    {
+      "name": "更多選擇",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h5a/hb1/522406070321182.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Coats-Jackets/32-Degrees-Youth-Lightweight-Hooded-Down-Jacket-Blue/p/1912123-BLU",
+      "category": "新品上市"
+    },
+    {
+      "name": "更多選擇",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hb5/hca/524041776889886.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/MAMMUT-Ladies-Hooded-Hiking-Jacket-Black/p/1846437-BLK",
+      "category": "新品上市"
+    },
+    {
+      "name": "正負零 無線吸塵器 XJC-Y011",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h4c/h6b/468568684429342.jpg",
+      "link": "https://www.costco.com.tw/Televisions-Appliances/Small-Appliances/Vacuums-Floor-Care/0-Cordless-Vacuum-XJC-Y011/p/160970",
+      "category": "新品上市"
+    },
+    {
+      "name": "戴森 HP系列空氣清淨機濾網 2入組",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/ha2/h8f/185158985187358.jpg",
+      "link": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Air-Purifiers-Filters-Accessories/Dyson-HP-Series-Air-Purifier-Filter-2-Pack/p/141920",
+      "category": "新品上市"
+    },
+    {
+      "name": "更多選擇",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h71/he1/413801563160606.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/Brush-Finch-Mens-Polartec-Fleece-Jacket-Dark-Blue/p/8524374-DBL1",
+      "category": "新品上市"
+    },
+    {
+      "name": "更多選擇",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hfb/hef/524432165077022.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/Dakine-Mens-Windproof-Water-Repellent-Puffer-Vest-Black/p/2229000-BLK",
+      "category": "新品上市"
+    },
+    {
+      "name": "更多選擇",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hdb/h88/523257907609630.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/MAMMUT-Ladies-Lightweight-Hooded-Jacket-Purple/p/1846438-PUR",
+      "category": "新品上市"
+    },
+    {
+      "name": "更多選擇",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hd0/h5e/519858639142942.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Tops/32-Degrees-Kids-Heat-Tee-2-Pack-Set/p/144743",
+      "category": "新品上市"
+    },
+    {
+      "name": "更多選擇",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/he9/h6b/523257902530590.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/Columbia-Ladies-Softshell-Jacket-Black/p/1846436-BLK",
+      "category": "新品上市"
+    },
+    {
+      "name": "更多選擇",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h7a/h3b/527371828625438.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/RVCA-Mens-Sueded-Jersey-Long-Sleeve-Tee-Beige/p/159503-BGE",
+      "category": "新品上市"
+    },
+    {
+      "name": "戴森 強效極靜抗敏空氣清淨機 BP02 + HEPA濾網 X 1入 + 活性碳濾網 X 2入",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h74/hce/382511682781214.jpg",
+      "link": "https://www.costco.com.tw/Televisions-Appliances/Cooling-Heating-Air-Treatment/Air-Purifiers-Filters-Accessories/Dyson-Purifier-BigQuiet-BP02-Filter-X-3-Pack/p/156487",
+      "category": "新品上市"
+    },
+    {
+      "name": "更多選擇",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h6a/h16/522084022845470.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Tops/Scotch-Soda-Kids-Fleece-Holiday-Sweatshirt-Dark-Blue/p/4091717-DBL",
+      "category": "新品上市"
+    },
+    {
+      "name": "Saikai 日本製輕量瓷製丼碗 3件組",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h5f/hf0/523257672302622.jpg",
+      "link": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Dinnerware-Flatware/Saikai-Japanese-Style-Ceramic-Dinner-Bowls-3-Piece-Set/p/164478",
+      "category": "新品上市"
+    },
+    {
+      "name": "Acer Nitro 23.8吋 VG240Y W5 電競螢幕",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hd7/h7f/508719799009310.jpg",
+      "link": "https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Monitors/Acer-Nitro-238-inch-VG240Y-W5-Gaming-Monitor/p/163802",
+      "category": "新品上市"
+    },
+    {
+      "name": "HP OmniBook 3 14吋 AI 筆記型電腦 14-HV0028AU",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h48/hae/522083800088606.jpg",
+      "link": "https://www.costco.com.tw/Digital-Mobile/Laptops-Computers/Laptops/HP-OmniBook-3-14-inch-AI-Laptop-14-HV0028AU/p/162979",
+      "category": "新品上市"
+    },
+    {
+      "name": "Mio Mivue 906W 4K高解析安全預警九合一行車紀錄器 Wi-Fi GPS 附 32GB 記憶卡",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h47/h64/522083799400478.jpg",
+      "link": "https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/Mio-Mivue-906W-4K-Dash-Camera-Wi-Fi-GPS-with-32GB-Micro-SD-Card/p/162751",
+      "category": "新品上市"
+    },
+    {
+      "name": "Samsung 75吋 Neo QLED 4K AI 量子智慧顯示器 QA75QN70HAXXZW",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h2e/hf4/524431971450910.jpg",
+      "link": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/Samsung-75-inch-Neo-QLED-4K-AI-Smart-Monitor-QA75QN70HAXXZW/p/161505",
+      "category": "新品上市"
+    },
+    {
+      "name": "更多選擇",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/ha6/h44/509161263759390.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Shoes/Womens-Shoes/Kirkland-Signature-Unisex-Shearling-Slipper-Black/p/7771737-FY27BLK",
+      "category": "新品上市"
+    },
+    {
+      "name": "更多選擇",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h2f/h81/508719913762846.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Coats-Jackets/32-Degrees-Ladies-Quilted-Hooded-Jacket-Blue/p/2010460-BLU",
+      "category": "新品上市"
+    },
+    {
+      "name": "Samsung 85吋 Neo QLED 4K AI 量子智慧顯示器QA85QN70HAXXZW",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/heb/hec/524431971516446.jpg",
+      "link": "https://www.costco.com.tw/Televisions-TV-Accessories/p/161504",
       "category": "新品上市"
     }
   ],
   "hot_buys": [
+    {
+      "name": "普利司通輪胎/ 限時優惠折扣中",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h78/hb0/455933833805854.jpg",
+      "link": "https://www.costco.com.tw/Bridgestone/Bridgestone-Tire-Exclusive-Limited-Time-Offer/p/110563",
+      "category": "限時優惠",
+      "online_only": true
+    },
     {
       "name": "倍耐力輪胎 / 限時優惠折扣中",
       "price": null,
@@ -575,314 +583,306 @@
       "online_only": true
     },
     {
-      "name": "Ergoking 網布人體工學椅 171 S Plus系列",
+      "name": "Bose SoundLink Flex 便攜式藍牙喇叭 (第2代)",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hb8/h49/69411990372382.jpg",
-      "link": "https://www.costco.com.tw/Furniture-Kitchen/Furniture/Computer-Desk-Chair-Sets/Ergoking-Mesh-Chair-171-S-Plus/p/132324",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h34/h2e/468935610892318.jpg",
+      "link": "https://www.costco.com.tw/Digital-Mobile/Wearables-Audio/Bluetooth-Speakers-Landline-Phones/Bose-SoundLink-Flex-Portable-Speaker-SE-2nd-Gen/p/159899",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "TCL 85吋 C7L 頂級 SQD-Mini LED 量子智能連網液晶顯示器 不含視訊盒 85C7L",
+      "name": "BRITA Cube Cool 瞬熱智能溫控冰溫熱 UVC 滅菌開飲機(共6芯 )BRITA Cube Cool-BE",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hc3/he1/490097891606558.jpg",
-      "link": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/80-Above-TVs/TCL-85-inch-C7L-Premium-SQD-Mini-LED-Smart-Monitor-without-Tuner-Box-85C7L/p/161710",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h2e/h6b/490097984241694.jpg",
+      "link": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Water-Dispensers-Water-Purification/BRITA-Cube-Cool-Water-Dispenser-Inc6-MAXTRA-PRO-Filters-BRITA-Cube-Cool-BE/p/162794",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "伊萊克斯 12公斤/9公斤 極淨呵護系列 UltimateCare 700 洗脫烘衣機 EWW1243R7WC",
+      "name": "飛利浦 手沖美式咖啡機 HD7781",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hc7/h8c/346620866789406.jpg",
-      "link": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Electrolux-12-kg-9-kg-UltimateCare-700-Washer-Dryer-EWW1243R7WC/p/152411",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h70/h64/490097976442910.jpg",
+      "link": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/Philips-Auto-American-Coffee-Machine-HD7781/p/162416",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "TCL 98吋 C8L 頂級 SQD-Mini LED 量子智能連網液晶顯示器 不含視訊盒 98C8L",
+      "name": "肌研 極潤保濕化粧水組 保濕型 400毫升 X 1入 + 保濕型 100毫升 X 2入",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h88/h4c/490097874468894.jpg",
-      "link": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/80-Above-TVs/TCL-98-inch-C8L-Premium-SQD-Mini-LED-Smart-Monitor-without-Tuner-Box-98C8L/p/161704",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h5d/h36/169023298699294.jpg",
+      "link": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Skin-Care/Hada-Labo-Gokujyun-Lotion-400-ml-X-1-Pack-Gokujyun-Lotion-100-ml-X-2-Pack/p/406082",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "大田海洋 鱈魚黑芝麻夾心絲 720公克",
+      "name": "Scoop Away 超凝結貓砂 4.76公斤 X 4入",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h92/h00/527372171444254.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Dah-Tien-Sesame-Cod-Sheets-720-g/p/231059",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h96/h97/523257630949406.jpg",
+      "link": "https://www.costco.com.tw/c/Scoop-Away-Complete-Performance-Plus-Cat-Litter-476-kg-X-4-Count/p/1529177",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "凱馨 台灣冷凍法洛斯土雞骨腿切塊 1公斤 X 4入",
+      "name": "Ariel 4D 超強極淨洗衣膠囊 70顆 X 2袋入",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/haa/hae/70333716365342.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Seafood-Meat/Kaishing-Taiwan-Frozen-Pharos-Native-Chopped-Leg-1-kg-X-4-Count/p/133313",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hd7/h4a/434799001763870.jpg",
+      "link": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Laundry-Care/Ariel-4D-Antibacterial-Anti-Mite-Laundry-Capsules-70-Count-X-2-Pack/p/337700",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "名廚美饌 冷凍德國豬腳 700公克 X 3入",
+      "name": "五月花 三層抽取式廚房紙巾 80抽 X 24入",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h0b/h27/309921252802590.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/PGI-Cuisine-De-Chef-Frozen-Roasted-Pork-Knuckle-700-g-X-3-Count/p/141223",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hdc/h50/151758801895454.jpg",
+      "link": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Toilet-Paper-Paper-Towels/Mayflower-3-Ply-Interfold-Kitchen-Towel-80-Sheet-X-24-Count/p/239289",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "雀巢纖怡 草莓穀物棒 & 蔓越莓牛奶穀物棒 23.5公克 X 32條",
+      "name": "舒潔 Viva 三層廚房紙巾 60張 X 16卷",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hd7/hf7/438876348022814.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Nestle-Fitness-Red-Berries-Cranberry-Milk-Cereal-Bar-235-g-X-32-Count/p/227818",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h82/h57/120613024890910.jpg",
+      "link": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Toilet-Paper-Paper-Towels/Kleenex-Viva-3-ply-Kitchen-Towel-60-Sheet-X-16-Roll/p/127295",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "Purina DentaLife 成貓潔牙餅 鮭魚風味 51公克 X 6入",
+      "name": "大武山牧場 茶葉蛋 600公克 X 6包",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h53/h5c/490097852710942.jpg",
-      "link": "https://www.costco.com.tw/Household-Baby-Toys/Pet-Supplies/Pet-Treats-Health/Purina-DentaLife-Cat-Dental-Treats-Salmon-51-g-X-6-Pack/p/160083",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h2e/h7a/469716638728222.jpg",
+      "link": "https://www.costco.com.tw/Food-Dining/Groceries/Canned-Prepared-Food/Dawushan-Egg-Farm-Tea-Eggs-600-g-X-6-Pack/p/134819",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "更多選擇",
+      "name": "Nature Made 萊萃美 魚油軟膠囊 200粒",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h8a/h03/504581528944670.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Adidas-Originals-Mens-Short-Sleeve-Tee-2-Pack-Set-White-White/p/159606-WHT",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h28/h31/325606393249822.jpg",
+      "link": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Nature-Made-Super-Strength-Fish-Oil-200-Softgel/p/379207",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "更多選擇",
+      "name": "克寧 紐西蘭全脂奶粉 2.5公斤",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h09/h07/84088490000414.jpg",
-      "link": "https://www.costco.com.tw/c/Pentel-Ain-Stein-Pencil-Refills-12-Count/p/134889",
-      "category": "限時優惠",
-      "online_only": true
-    },
-    {
-      "name": "Simoniz 星耀無水洗車蠟 500毫升 X 2入",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h5e/h82/379074478211102.jpg",
-      "link": "https://www.costco.com.tw/Sports-Lifestyle/Automotive/Exterior-Car-Care/Simoniz-Waterless-Wash-Wax-500-ml-X-2-Pack/p/156122",
-      "category": "限時優惠",
-      "online_only": true
-    },
-    {
-      "name": "可樂果 墨魚香腸口味 90公克 X 10包 共900公克",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h26/h68/490098149392414.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Koloko-Pea-Crackers-Squid-Sausage-Flavor-90-g-X-10-Pack-900-g/p/886604",
-      "category": "限時優惠",
-      "online_only": true
-    },
-    {
-      "name": "Pentel Energel 耐水極速鋼珠筆 0.5公釐 X 12支多種顏色選擇",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h32/hf1/15234290548766.jpg",
-      "link": "https://www.costco.com.tw/c/Pentel-Energel-Waterproof-Ballpoint-Pen-05-mm-X-12-Count-Various-Colors-Available/p/117281",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h5a/hfa/99114369974302.jpg",
+      "link": "https://www.costco.com.tw/Food-Dining/Drinks/Powdered-Drink-Mix-Cereal-Oats/KLIM-New-Zealand-Full-Cream-Milk-Powder-25-kg/p/130352",
       "category": "限時優惠",
       "online_only": true
     },
     {
       "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hf5/h14/452308882849822.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Adidas-Mens-Active-Boxer-3-Pack-Set/p/158877",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h6d/h29/509161199337502.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/Tommy-Hilfiger-Mens-Lightweight-Softshell-Jacket-Dark-Blue/p/2007566-DBL",
+      "category": "限時優惠",
+      "online_only": true
+    },
+    {
+      "name": "Astonish 英國潔 抑菌除污浴廁清潔劑 750毫升 X 3入",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hde/hd6/50344408875038.jpg",
+      "link": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Cleaning-Supplies/Astonish-Bathroom-Cleaner-Fresh-Breeze-750-ml-X-3-Count/p/130434",
+      "category": "限時優惠",
+      "online_only": true
+    },
+    {
+      "name": "冷凍午仔魚排 2公斤",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hbd/h47/507675151728670.jpg",
+      "link": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Seafood-Meat/Frozen-Threadfin-Fish-Fillet-2-kg/p/237825",
+      "category": "限時優惠",
+      "online_only": true
+    },
+    {
+      "name": "AQI 雅葵 綿羊油潤膚霜 575公克 X 2入",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h8c/h4c/174435503931422.jpg",
+      "link": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Sun-Care/AQI-Lanolin-Cream-575-g-X-2-Pack/p/141526",
+      "category": "限時優惠",
+      "online_only": true
+    },
+    {
+      "name": "大魯閣儲值金 NT$2,000 附棒壘球打擊場會員一年",
+      "price": 2000,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h0e/h0f/187953428856862.jpg",
+      "link": "https://www.costco.com.tw/Sports-Lifestyle/Garden-Lifestyle/Tickets-Voucher/TAROKO-App-E-money-NT2000-with-1-Year-Membership/p/142634",
+      "category": "限時優惠",
+      "online_only": true
+    },
+    {
+      "name": "AQI雅葵 綿羊油沐浴乳 1500毫升",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h7b/h58/174435487678494.jpg",
+      "link": "https://www.costco.com.tw/Health-Beauty/Personal-Care/Bath-Body/AQI-Lanolin-Luxe-Shower-Cream-1500-ml/p/141525",
+      "category": "限時優惠",
+      "online_only": true
+    },
+    {
+      "name": "好自在 熊抱散熱安睡褲 24片",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h38/h75/466558421401630.jpg",
+      "link": "https://www.costco.com.tw/Health-Beauty/Personal-Care/Feminine-Care/Whisper-Super-Premium-Pants-24-Piece/p/152953",
+      "category": "限時優惠",
+      "online_only": true
+    },
+    {
+      "name": "77巧克力共和國 台灣凍頂烏龍茶巧克力 600公克",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hf0/h65/467458981298206.jpg",
+      "link": "https://www.costco.com.tw/Food-Dining/Snacks/Candies-Chocolates/77-Republic-of-Chocolate-Taiwan-Dong-Ding-Oolong-Tea-Chocolate-600-g/p/300088",
+      "category": "限時優惠",
+      "online_only": true
+    },
+    {
+      "name": "艾瑪絲 草本胺基酸每日健康洗髮沐浴露 1000毫升 清橙雪松",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h8b/hbf/349916536504350.jpg",
+      "link": "https://www.costco.com.tw/Health-Beauty/Personal-Care/Shampoo-Conditioner/Aromase-Herbal-Daily-Shampoo-Body-Wash-1000-ml-Citrus-Cedarwood/p/150878",
+      "category": "限時優惠",
+      "online_only": true
+    },
+    {
+      "name": "愛康涼感衛生棉 日用型 24公分 8片 X 16包",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h4f/he9/202920731967518.jpg",
+      "link": "https://www.costco.com.tw/Health-Beauty/Personal-Care/Feminine-Care/ICON-Cooling-Sanitary-Pad-Regular-24cm-8-Piece-X-16-Pack/p/139913",
+      "category": "限時優惠",
+      "online_only": true
+    },
+    {
+      "name": "Webber Naturals 葡萄籽精華膠囊 180顆",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h13/h11/168871490584606.jpg",
+      "link": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Webber-Naturals-Grape-Seed-Extract-Capsule-180-Capsule/p/877125",
+      "category": "限時優惠",
+      "online_only": true
+    },
+    {
+      "name": "伊萊克斯 700系列 346公升 AI變頻獨立式上冷藏下冷凍雙門冰箱 EBM3402L-W",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hec/h2b/470130459672606.jpg",
+      "link": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Fridges-Freezers/Overall-Capacity-350-500-L/Electrolux-346-L-700-Series-AI-CoolAssist-2-Door-Fridge-EBM3402L-W/p/160928",
+      "category": "限時優惠",
+      "online_only": true
+    },
+    {
+      "name": "Scott 萬用強吸力紙抹布 55張 X 10捲",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/he6/hd7/86648396152862.jpg",
+      "link": "https://www.costco.com.tw/Sports-Lifestyle/Automotive/Exterior-Car-Care/Scott-Shop-Multi-Purpose-Towels-55-Sheet-X-10-Roll/p/1509965",
       "category": "限時優惠",
       "online_only": true
     },
     {
       "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hbe/h6e/471216592781342.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Socks-Underwear/Cole-Haan-Mens-Dress-Socks-10-Pack-Set/p/926341",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h80/h10/509161244950558.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Tommy-Hilfiger-Mens-Fleece-Sweatshirt-Dark-Blue/p/2010534-DBL",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "oceanrich 不鏽鋼錐刀電動磨豆機 #G3",
+      "name": "Lifetime 四呎折疊桌 2入",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h7f/h59/379632479404062.jpg",
-      "link": "https://www.costco.com.tw/Televisions-Appliances/Kitchen-Appliances/Coffee-Machines-Blenders-Juicers/oceanrich-Grinder-G3/p/156091",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h04/h61/308411254145054.jpg",
+      "link": "https://www.costco.com.tw/Lawn-Garden/Patio-Furniture/Outdoor-Patio-Furniture/Lifetime-4-Foot-Adjustable-Height-Nesting-Table-2-Pack/p/1653371",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "更多選擇",
+      "name": "米森 有機黑芝麻餅 30公克 X 20包",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h43/h8a/485340880207902.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Bottoms/AG-Mens-Modern-Jeans-Dark-Blue/p/1846554-DBL",
-      "category": "限時優惠",
-      "online_only": true
-    },
-    {
-      "name": "更多選擇",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hb3/h14/524873228353566.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Pajamas/Lucky-Brand-Ladies-Long-Sleeve-Sleepwear-2-Piece-Set-Beige/p/701260-BGE",
-      "category": "限時優惠",
-      "online_only": true
-    },
-    {
-      "name": "Charmnap 女性漏尿墊 150cc 120片",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hbf/hcf/436453413978142.jpg",
-      "link": "https://www.costco.com.tw/Health-Beauty/Personal-Care/Adult-Diapers-Incontinence/Charmnap-Incontinence-Pad-150-cc-120-Piece/p/159683",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h93/h47/118320178855966.jpg",
+      "link": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/Vilson-Organic-Black-Sesame-Cracker-30-g-X-20-Pack/p/136724",
       "category": "限時優惠",
       "online_only": true
     },
     {
       "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hc1/hda/503697507352606.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/Banana-Republic-Mens-Puffer-Vest-Black/p/2007975-BLK",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h20/hc0/523569932927006.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Bottoms/Tommy-Hilfiger-Mens-Pants-Dark-Blue/p/2010529-DBL",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "Hario V60 手沖咖啡套組",
+      "name": "大成 冷凍香酥原味炸雞柳 1.7公斤",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h7f/hdd/524431997468702.jpg",
-      "link": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Coffee-Accessories-Drinkware/Hario-V60-Coffee-Server-Set/p/164533",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h73/h61/368495304835102.jpg",
+      "link": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Dachan-Frozen-Original-Fried-Chicken-Breast-Strips-17-kg/p/153647",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "東芝 Regza 75型 4K QLED 144Hz 全陣列背光智慧顯示器 75Z670NT",
+      "name": "舒潔 女性濕式衛生紙 40抽 X 12包",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h4d/h80/438072159993886.jpg",
-      "link": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/Toshiba-Regza-75-inch-Full-Array-4K-QLED-144Hz-Smart-Monitor-75Z670NT/p/152535",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h69/h9e/455933807755294.jpg",
+      "link": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Toilet-Paper-Paper-Towels/Kleenex-Lady-Moist-Wipes-40-Sheet-X-12-Count/p/161113",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "Hisense 4K 三雷射 劇院雷射投影機 3000流明 C2 Ultra",
+      "name": "Ito-En 伊藤園 Oi Ocha 綠茶 900毫升 X 12入",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h4e/h42/491336041562142.jpg",
-      "link": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Projectors-Movies/Hisense-4K-TriChroma-Laser-Projector-3000-Lumens-C2-Ultra/p/162862",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hba/hf0/67984626122782.jpg",
+      "link": "https://www.costco.com.tw/Food-Dining/Drinks/Tea/Ito-En-Oi-Ocha-Green-Tea-900-ml-X-12-Count/p/209252",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "更多選擇",
+      "name": "森永in果凍 (維他命) 百香果口味 180公克 X 18入",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/he4/h01/488918674931742.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Coats-Jackets/Columbia-Mens-Shell-Jacket/p/159781",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h1b/h7d/349916572287006.jpg",
+      "link": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/Morinaga-in-Jelly-Vitamin-Passion-Fruit-Flavor-180-g-X-18-CountIN-Jelly-Vitamin-Passion-Fruit-Flavor-180-g-X-18-Count/p/207056",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "Pentel 雙頭油性筆 36支多種顏色選擇",
+      "name": "威滅滅蟑隊-s",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h0e/h52/45584444129310.jpg",
-      "link": "https://www.costco.com.tw/Office-School/School-Stationery/Writing-Supplies/Pentel-Dual-End-Permanent-Markers-36-Count-Various-Colors-Available/p/129592",
-      "category": "限時優惠",
-      "online_only": true
-    },
-    {
-      "name": "更多選擇",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h9b/h7a/505689324159006.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Layer-Zero-Ladies-Long-Sleeve-Top-2-Pack-Set/p/160490",
-      "category": "限時優惠",
-      "online_only": true
-    },
-    {
-      "name": "Tunap 989 柴油引擎噴油嘴清潔劑 300 毫升 X 2 入",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h79/h22/520916791885854.jpg",
-      "link": "https://www.costco.com.tw/Sports-Lifestyle/Automotive/Car-Oils-Fluids/Tunap-989-Injector-Direct-Cleaner-300-ml-X-2-Pack/p/151033",
-      "category": "限時優惠",
-      "online_only": true
-    },
-    {
-      "name": "Pro'sKit 寶工液壓機械手套 附手鉗 / 10歲以上",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h36/h29/172356531421214.jpg",
-      "link": "https://www.costco.com.tw/Household-Baby-Toys/Toys/Board-Games-Puzzles/ProsKit-Hydraulic-Cyborg-Hand-With-Pliers-Ages-10-and-Up/p/129850",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hdb/h5a/223927011901470.jpg",
+      "link": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Pest-Control-Air-Care/-s/p/73655",
       "category": "限時優惠",
       "online_only": true
     },
     {
       "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h89/hd5/492430282555422.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Brush-Finch-Ladies-Long-Sleeve-Cashmere-Polo-Shirt-Blue/p/8527265-BLU",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hef/h99/422090958405662.jpg",
+      "link": "https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/Medicom-Vulcan-Nitrile-Gloves-150-Count-X-1-Box/p/158062",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "更多選擇",
+      "name": "Tartuferia 黑松露菌菇醬 500公克",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h27/ha7/484307084345374.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Mens-Clothing/Mens-Tops/Polo-Ralph-Lauren-Short-Sleeve-Polo-Shirt-Black/p/1846551-BLK",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hb4/h17/31835974762526.jpg",
+      "link": "https://www.costco.com.tw/Food-Dining/Groceries/Cooking-Oil-Sauces/Tartuferia-Black-Truffle-Pate-500-g/p/125936",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "金博家 貓山王海鹽榴槤冰淇淋 473毫升 X 2入",
+      "name": "198公分 / 6.5呎 LED 聖誕樹",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hbb/h03/221227230199838.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Desserts-Ice-Cream/Jinbo-Musang-King-Sea-Salt-Durian-Ice-Cream-473-ml-X-2-Count/p/144661",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hb2/h52/384281343557662.jpg",
+      "link": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/198-cm-65-ft-Pre-Lit-LED-Tree/p/1785079",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "更多選擇",
+      "name": "倍淨 平板型貓抓板 XL 3入",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hf6/hf0/504930963587102.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/Banana-Republic-Ladies-Crew-Neck-Button-Front-Cardigan-Beige/p/2010222-BGE",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h9e/hca/400747616895006.jpg",
+      "link": "https://www.costco.com.tw/Household-Baby-Toys/Pet-Supplies/Pet-Toys-Accessories/PurreLand-Flat-Cat-Scratcher-XL-3-Count/p/164978",
       "category": "限時優惠",
       "online_only": true
     },
     {
-      "name": "更多選擇",
+      "name": "洽富 台灣冷凍氣冷雞雞腿切塊 600公克 X 8入",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h44/h78/489268562067486.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Clothing-Sets-Accessories/Pekkle-Kids-Long-Sleeve-2-Piece-Set/p/2010509",
-      "category": "限時優惠",
-      "online_only": true
-    },
-    {
-      "name": "更多選擇",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hb0/hd3/505689517621278.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Socks-Intimates/Halston-Ladies-Warm-Tights-2-Pack-Black/p/1925490",
-      "category": "限時優惠",
-      "online_only": true
-    },
-    {
-      "name": "伊萊克斯 11公斤/7公斤 極淨呵護系列 Ultimate Care 500 洗脫烘衣機 EWW1123P5WC",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hd9/ha4/332442479001630.jpg",
-      "link": "https://www.costco.com.tw/Televisions-Appliances/Large-Appliances/Washers-Dryers/Washer-Size-10-15-kg/Electrolux-11-kg-7-kg-Ultimate-Care-500-Washer-Dryer-EWW1123P5WC/p/151339",
-      "category": "限時優惠",
-      "online_only": true
-    },
-    {
-      "name": "更多選擇",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h94/h55/491336120598558.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Womens-Clothing/Womens-Tops/DKNY-Jeans-Womens-Sweatshirt-Beige/p/2010465-BGE",
-      "category": "限時優惠",
-      "online_only": true
-    },
-    {
-      "name": "更多選擇",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h83/h5a/502266245677086.jpg",
-      "link": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Bottles/HOUSUXI-Peanuts-Tritan-Water-Bottle-760-ml-X-2-Piece-Set/p/163414",
-      "category": "限時優惠",
-      "online_only": true
-    },
-    {
-      "name": "更多選擇",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h8a/hb1/419358485151774.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Clothing-Sets-Accessories/Jurassic-World-Kids-Jacket-Green/p/8523774-GRN",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h36/h89/173234193858590.jpg",
+      "link": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Seafood-Meat/Charming-Food-Taiwan-Frozen-Air-Chilled-Chopped-Chicken-Leg-600g-X-8-Count/p/141711",
       "category": "限時優惠",
       "online_only": true
     }
