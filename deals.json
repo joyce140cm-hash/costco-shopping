@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-13 15:08",
+  "updated": "2026-12-14 16:28",
   "note": "優惠券/新品：全台門市（含中和店）適用。限時優惠：僅限線上購物。",
   "coupons": [
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h5a/hfa/99114369974302.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h20/h1a/434799001403422.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h20/h1a/434799001403422.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h5a/hfa/99114369974302.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
@@ -47,14 +47,14 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h24/h90/508720219226142.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/ha5/hd5/450045559275550.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/ha5/hd5/450045559275550.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h24/h90/508720219226142.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
@@ -89,7 +89,7 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/he7/h02/29596038725662.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hba/he7/260838176423966.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
@@ -103,14 +103,14 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/haa/h16/401755895922718.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/he7/h02/29596038725662.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h29/hd7/504931027812382.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/haa/h16/401755895922718.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
@@ -124,14 +124,21 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/ha1/he8/80975828615198.webp",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/he3/h32/174614640721950.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h19/hb2/381454903967774.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h29/hd7/504931027812382.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "優惠券特價"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/ha1/he8/80975828615198.webp",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
@@ -145,7 +152,7 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hfd/ha2/256217478922270.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h19/hb2/381454903967774.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
@@ -153,13 +160,6 @@
       "name": "速配限區隔日達",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h69/hc6/51290120126494.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hf4/h20/503697350361118.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
@@ -185,6 +185,13 @@
       "category": "優惠券特價"
     },
     {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h1f/h57/417417250242590.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "優惠券特價"
+    },
+    {
       "name": "TCL 75吋 P7L 高階 QLED Google TV 量子智能連網液晶顯示器 不含視訊盒 75P7L",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h00/h90/501514872782878.jpg",
@@ -194,14 +201,14 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h1f/h57/417417250242590.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hbf/hf0/519858869141534.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/he8/he5/527372093489182.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hf4/h20/503697350361118.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
@@ -210,6 +217,13 @@
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h3e/h08/501514809933854.jpg",
       "link": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Makeup-Beauty-Accessories/ETUDE-PDRN-BB-Cream-Set/p/160497",
+      "category": "優惠券特價"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h02/hc1/520917034336286.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
     {
@@ -234,6 +248,20 @@
       "category": "優惠券特價"
     },
     {
+      "name": "更多選擇",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hd0/h5e/519858639142942.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Tops/32-Degrees-Kids-Heat-Tee-2-Pack-Set/p/144743",
+      "category": "優惠券特價"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/he8/he5/527372093489182.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "優惠券特價"
+    },
+    {
       "name": "速配限區隔日達",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h89/hd5/492430282555422.jpg",
@@ -243,51 +271,37 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h39/h48/263832345378846.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h25/he3/350052653989918.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
     {
-      "name": "速配限區隔日達",
+      "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hb5/h4a/69176989515806.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h78/h83/491324530458654.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hc7/h99/488919043244062.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h5b/h67/422090923868190.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hbb/h5a/502266564706334.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h28/hec/524872811773982.jpg",
+      "link": "https://www.costco.com.tw/Furniture-Kitchen/Bedding/Holiday-Decor/Kirkland-Signature-Double-Sided-Wrapping-Paper-Various-Styles-Available/p/1487739",
       "category": "優惠券特價"
     }
   ],
   "new_items": [
     {
+      "name": "Samsung 75吋 Neo QLED 4K AI 量子智慧顯示器 QA75QN70HAXXZW",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h2e/hf4/524431971450910.jpg",
+      "link": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/Samsung-75-inch-Neo-QLED-4K-AI-Smart-Monitor-QA75QN70HAXXZW/p/161505",
+      "category": "新品上市"
+    },
+    {
       "name": "速配限區隔日達",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h70/h64/490097976442910.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "新品上市"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h3c/ha7/510168972427294.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "新品上市"
     },
@@ -299,10 +313,10 @@
       "category": "新品上市"
     },
     {
-      "name": "速配限區隔日達",
+      "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h3c/ha7/510168972427294.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hd0/h5e/519858639142942.jpg",
+      "link": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Tops/32-Degrees-Kids-Heat-Tee-2-Pack-Set/p/144743",
       "category": "新品上市"
     },
     {
@@ -341,20 +355,6 @@
       "category": "新品上市"
     },
     {
-      "name": "APMEX 史努比聖誕節 黃金條塊 999.9純金 0.5公克",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h13/h33/538228790657054.jpg",
-      "link": "https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/Precious-Metal-Bullion-and-Gold-Bars/APMEX-Peanuts-Snoopy-Christmas-Gold-Bullion-05-g/p/162098",
-      "category": "新品上市"
-    },
-    {
-      "name": "Samsung 65吋 Mini LED 4K AI 量子智慧顯示器 UA65M70HAXXZW",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h3c/ha2/509995007410206.jpg",
-      "link": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/Samsung-65-inch-Mini-LED-4K-AI-Quantum-Smart-Monitor-UA65M70HAXXZW/p/161513",
-      "category": "新品上市"
-    },
-    {
       "name": "速配限區隔日達",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h15/h43/522083998007326.jpg",
@@ -362,17 +362,24 @@
       "category": "新品上市"
     },
     {
-      "name": "Saikai 日本製輕量瓷製丼碗 3件組",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h5f/hf0/523257672302622.jpg",
-      "link": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Dinnerware-Flatware/Saikai-Japanese-Style-Ceramic-Dinner-Bowls-3-Piece-Set/p/164478",
-      "category": "新品上市"
-    },
-    {
       "name": "速配限區隔日達",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/hc7/hf1/523570015043614.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "新品上市"
+    },
+    {
+      "name": "一榮 燒帆立貝 300公克",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/ha8/h7d/527152360030238.jpg",
+      "link": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Ichiei-Grilled-Scallops-300-g/p/164293",
+      "category": "新品上市"
+    },
+    {
+      "name": "美舒律 蒸氣眼罩 舒緩氛享組 新年限定 馬上春暖禮盒 36片裝",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hac/h55/523257626820638.jpg",
+      "link": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Makeup-Beauty-Accessories/MegRhythm-Gentle-Steam-Eye-Mask-Fragrance-Set-New-Year-Limited-36-Pack/p/146980",
       "category": "新品上市"
     },
     {
@@ -390,69 +397,6 @@
       "category": "新品上市"
     },
     {
-      "name": "翠菓子 小熊維尼造型餅乾桶 320公克",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h3a/h4c/526007724015646.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/TRYGOODZ-Winnie-the-Pooh-Cookie-Jar-320-g/p/821925",
-      "category": "新品上市"
-    },
-    {
-      "name": "美舒律 蒸氣眼罩 舒緩氛享組 新年限定 馬上春暖禮盒 36片裝",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hac/h55/523257626820638.jpg",
-      "link": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Makeup-Beauty-Accessories/MegRhythm-Gentle-Steam-Eye-Mask-Fragrance-Set-New-Year-Limited-36-Pack/p/146980",
-      "category": "新品上市"
-    },
-    {
-      "name": "更多選擇",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hd0/h5e/519858639142942.jpg",
-      "link": "https://www.costco.com.tw/Clothing-Accessories/Kids-Clothing/Kids-Tops/32-Degrees-Kids-Heat-Tee-2-Pack-Set/p/144743",
-      "category": "新品上市"
-    },
-    {
-      "name": "一榮 燒帆立貝 300公克",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/ha8/h7d/527152360030238.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Ichiei-Grilled-Scallops-300-g/p/164293",
-      "category": "新品上市"
-    },
-    {
-      "name": "LG 43吋 QNED AI 4K mini LED 智慧顯示器 70系列 43QNED70BTA",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h40/h1b/501514886021150.jpg",
-      "link": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/30-49-TVs/LG-43-inch-QNED-AI-4K-Mini-LED-Smart-TV-70-Series-43QNED70BTA/p/162235",
-      "category": "新品上市"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hed/heb/520916889042974.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "新品上市"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hdc/h82/118957154566174.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "新品上市"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h9c/hb7/523569462312990.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "新品上市"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h96/hfc/526375726120990.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "新品上市"
-    },
-    {
       "name": "雙月 冷凍蛤蜊燉雞腿湯 1.55公斤",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h9f/ha7/536636060762142.jpg",
@@ -460,17 +404,17 @@
       "category": "新品上市"
     },
     {
-      "name": "速配限區隔日達",
+      "name": "Samsung 65吋 Mini LED 4K AI 量子智慧顯示器 UA65M70HAXXZW",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h32/hf2/509996215107614.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h3c/ha2/509995007410206.jpg",
+      "link": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/60-69-TVs/Samsung-65-inch-Mini-LED-4K-AI-Quantum-Smart-Monitor-UA65M70HAXXZW/p/161513",
       "category": "新品上市"
     },
     {
-      "name": "速配限區隔日達",
+      "name": "翠菓子 小熊維尼造型餅乾桶 320公克",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h14/hca/524432102981662.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h3a/h4c/526007724015646.jpg",
+      "link": "https://www.costco.com.tw/Food-Dining/Snacks/Cookies-Chips/TRYGOODZ-Winnie-the-Pooh-Cookie-Jar-320-g/p/821925",
       "category": "新品上市"
     },
     {
@@ -490,35 +434,28 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hea/ha8/523258217463838.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h32/hf2/509996215107614.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "新品上市"
     },
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h9b/he1/527372032639006.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hed/heb/520916889042974.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "新品上市"
     },
     {
-      "name": "滿意寶寶 哆啦A夢輕巧褲 M號 216片",
+      "name": "Saikai 日本製輕量瓷製丼碗 3件組",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h91/ha8/507675169554462.jpg",
-      "link": "https://www.costco.com.tw/Household-Baby-Toys/Baby/Baby-Diapers-Wipes/MamyPoko-Doraemon-Diaper-Pants-Doraemon-Edition-Size-M-216-Piece/p/626085",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h5f/hf0/523257672302622.jpg",
+      "link": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Dinnerware-Flatware/Saikai-Japanese-Style-Ceramic-Dinner-Bowls-3-Piece-Set/p/164478",
       "category": "新品上市"
     },
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h58/hbc/526375730053150.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "新品上市"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h3b/h74/526375676837918.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h93/h6e/504581536579614.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "新品上市"
     },
@@ -532,7 +469,28 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h74/h14/489268383219742.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h3b/h74/526375676837918.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "新品上市"
+    },
+    {
+      "name": "滿意寶寶 哆啦A夢輕巧褲 M號 216片",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h91/ha8/507675169554462.jpg",
+      "link": "https://www.costco.com.tw/Household-Baby-Toys/Baby/Baby-Diapers-Wipes/MamyPoko-Doraemon-Diaper-Pants-Doraemon-Edition-Size-M-216-Piece/p/626085",
+      "category": "新品上市"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hdc/h82/118957154566174.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "新品上市"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h9c/hb7/523569462312990.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "新品上市"
     },
@@ -546,6 +504,27 @@
     {
       "name": "速配限區隔日達",
       "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h9b/he1/527372032639006.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "新品上市"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hea/ha8/523258217463838.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "新品上市"
+    },
+    {
+      "name": "LG 43吋 QNED AI 4K mini LED 智慧顯示器 70系列 43QNED70BTA",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h40/h1b/501514886021150.jpg",
+      "link": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/30-49-TVs/LG-43-inch-QNED-AI-4K-Mini-LED-Smart-TV-70-Series-43QNED70BTA/p/162235",
+      "category": "新品上市"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/ha0/h61/524431841329182.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "新品上市"
@@ -553,14 +532,35 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h1b/h35/491324453552158.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h74/h14/489268383219742.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "新品上市"
     },
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h71/h82/524432111632414.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/ha2/h0e/526007672799262.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "新品上市"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h58/hbc/526375730053150.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "新品上市"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h2a/h76/509161170501662.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "新品上市"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h1b/h35/491324453552158.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "新品上市"
     }
@@ -601,7 +601,7 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h71/h4f/349916404613150.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h5d/h36/169023298699294.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "限時優惠",
       "online_only": true
@@ -623,18 +623,18 @@
       "online_only": true
     },
     {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hfb/hb8/167692325945374.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "限時優惠",
-      "online_only": true
-    },
-    {
       "name": "五月花 妙用綿柔抽取衛生紙 輕巧包 130抽 X 108入",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h95/hdc/65294096039966.jpg",
       "link": "https://www.costco.com.tw/Household-Baby-Toys/Household-Essentials/Toilet-Paper-Paper-Towels/Mayflower-Multi-Function-Mini-Interfold-Tissue-Paper-130-Sheet-X-108-Count/p/187901",
+      "category": "限時優惠",
+      "online_only": true
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hfb/hb8/167692325945374.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "限時優惠",
       "online_only": true
     },
@@ -666,14 +666,6 @@
       "name": "速配限區隔日達",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h8c/hbc/120322073460766.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "限時優惠",
-      "online_only": true
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h5d/h36/169023298699294.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "限時優惠",
       "online_only": true
@@ -761,6 +753,14 @@
     {
       "name": "速配限區隔日達",
       "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h71/h4f/349916404613150.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "限時優惠",
+      "online_only": true
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/hb3/hf5/397423344517150.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "限時優惠",
@@ -807,18 +807,18 @@
       "online_only": true
     },
     {
-      "name": "Mio Mivue 906W 4K高解析安全預警九合一行車紀錄器 Wi-Fi GPS 附 32GB 記憶卡",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h47/h64/522083799400478.jpg",
-      "link": "https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/Mio-Mivue-906W-4K-Dash-Camera-Wi-Fi-GPS-with-32GB-Micro-SD-Card/p/162751",
-      "category": "限時優惠",
-      "online_only": true
-    },
-    {
       "name": "速配限區隔日達",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h3c/ha7/510168972427294.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "限時優惠",
+      "online_only": true
+    },
+    {
+      "name": "Mio Mivue 906W 4K高解析安全預警九合一行車紀錄器 Wi-Fi GPS 附 32GB 記憶卡",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h47/h64/522083799400478.jpg",
+      "link": "https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/Mio-Mivue-906W-4K-Dash-Camera-Wi-Fi-GPS-with-32GB-Micro-SD-Card/p/162751",
       "category": "限時優惠",
       "online_only": true
     },
@@ -833,7 +833,7 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h5a/hfa/99114369974302.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h20/h1a/434799001403422.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "限時優惠",
       "online_only": true
@@ -841,7 +841,7 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h20/h1a/434799001403422.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h5a/hfa/99114369974302.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "限時優惠",
       "online_only": true
@@ -881,7 +881,7 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h24/h90/508720219226142.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/ha5/hd5/450045559275550.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "限時優惠",
       "online_only": true
