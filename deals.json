@@ -1,11 +1,18 @@
 {
-  "updated": "2026-12-18 07:26",
+  "updated": "2026-12-19 07:08",
   "note": "優惠券/新品：全台門市（含中和店）適用。限時優惠：僅限線上購物。",
   "coupons": [
     {
       "name": "速配限區隔日達",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h20/h1a/434799001403422.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "優惠券特價"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hba/he7/260838176423966.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
@@ -47,6 +54,20 @@
     {
       "name": "速配限區隔日達",
       "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h2c/h06/472591607103518.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "優惠券特價"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h21/h10/226392004591646.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "優惠券特價"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/he3/h32/174614640721950.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
@@ -54,7 +75,7 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h2c/h06/472591607103518.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/ha5/hd5/450045559275550.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
@@ -68,7 +89,7 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/ha5/hd5/450045559275550.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hfd/ha2/256217478922270.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
@@ -87,24 +108,17 @@
       "category": "優惠券特價"
     },
     {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h94/hd1/490098158174238.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h21/h10/226392004591646.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "優惠券特價"
-    },
-    {
       "name": "艾瑪絲 頭皮養護三步驟組",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h7a/h3a/455933380460574.jpg",
       "link": "https://www.costco.com.tw/Health-Beauty/Personal-Care/Shampoo-Conditioner/AROMASE-3-Piece-Scalp-Treatment-Set/p/159776",
+      "category": "優惠券特價"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h94/hd1/490098158174238.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
     {
@@ -145,6 +159,13 @@
     {
       "name": "速配限區隔日達",
       "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h4e/h0d/187494378176542.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "優惠券特價"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/ha3/h5a/260837918539806.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
@@ -152,14 +173,14 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h59/hf7/223926832070686.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/haa/h16/401755895922718.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/haa/h16/401755895922718.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hbf/hf0/519858869141534.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
@@ -173,35 +194,7 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h4e/h0d/187494378176542.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hbf/hf0/519858869141534.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "CJ 冷凍韓式雜菜拌粉絲 295公克 X 4入",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h88/h67/452308877017118.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/CJ-Bibigo-Frozen-Japchae-with-Mushroom-295-g-X-4-Pack/p/132478",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h19/hb2/381454903967774.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h29/hd7/504931027812382.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h59/hf7/223926832070686.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
@@ -215,21 +208,14 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h9e/h30/415897099272222.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h28/h5a/470130472812574.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h69/hc6/51290120126494.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h1f/h57/417417250242590.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h19/hb2/381454903967774.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
@@ -243,15 +229,22 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h94/haf/507675075248158.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h9e/h30/415897099272222.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "優惠券特價"
     },
     {
-      "name": "ETUDE 裸瓷光濾鏡氣墊粉餅組",
+      "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h9f/h86/501514809868318.jpg",
-      "link": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Makeup-Beauty-Accessories/ETUDE-Filter-Cushion-Set/p/160499",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h29/hd7/504931027812382.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "優惠券特價"
+    },
+    {
+      "name": "CJ 冷凍韓式雜菜拌粉絲 295公克 X 4入",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h88/h67/452308877017118.jpg",
+      "link": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/CJ-Bibigo-Frozen-Japchae-with-Mushroom-295-g-X-4-Pack/p/132478",
       "category": "優惠券特價"
     },
     {
@@ -264,15 +257,8 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h28/h5a/470130472812574.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h69/hc6/51290120126494.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "優惠券特價"
-    },
-    {
-      "name": "TCL 75吋 P7L 高階 QLED Google TV 量子智能連網液晶顯示器 不含視訊盒 75P7L",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h00/h90/501514872782878.jpg",
-      "link": "https://www.costco.com.tw/Televisions-Appliances/TV-Home-Entertainment/Televisions-TV-Accessories/70-79-TVs/TCL-75-inch-P7L-Premium-QLED-Google-TV-Smart-Monitor-without-Tuner-Box-75P7L/p/161734",
       "category": "優惠券特價"
     },
     {
@@ -280,6 +266,20 @@
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/hdb/h5a/223927011901470.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "優惠券特價"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h1f/h57/417417250242590.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "優惠券特價"
+    },
+    {
+      "name": "ETUDE 裸瓷光濾鏡氣墊粉餅組",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h9f/h86/501514809868318.jpg",
+      "link": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Makeup-Beauty-Accessories/ETUDE-Filter-Cushion-Set/p/160499",
       "category": "優惠券特價"
     }
   ],
@@ -329,21 +329,7 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h93/hef/491324543696926.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "新品上市"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h7a/hd1/536636056436766.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "新品上市"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h0a/hea/509161149136926.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "新品上市"
     },
@@ -355,24 +341,24 @@
       "category": "新品上市"
     },
     {
-      "name": "雙月 冷凍蛤蜊燉雞腿湯 1.55公斤",
+      "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h9f/ha7/536636060762142.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Moon-Moon-Food-Frozen-Clam-Chicken-Soup-155-kg/p/164227",
-      "category": "新品上市"
-    },
-    {
-      "name": "PAMP 史努比營火 黃金條塊 999.9純金 5公克",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h97/ha5/538228782202910.jpg",
-      "link": "https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/Precious-Metal-Bullion-and-Gold-Bars/PAMP-Peanuts-Campfire-Gold-Ingot-5-g/p/159845",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h0a/hea/509161149136926.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "新品上市"
     },
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hc2/h2f/526375688044574.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h93/hef/491324543696926.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "新品上市"
+    },
+    {
+      "name": "雙月 冷凍蛤蜊燉雞腿湯 1.55公斤",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h9f/ha7/536636060762142.jpg",
+      "link": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Moon-Moon-Food-Frozen-Clam-Chicken-Soup-155-kg/p/164227",
       "category": "新品上市"
     },
     {
@@ -385,15 +371,36 @@
     {
       "name": "速配限區隔日達",
       "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hc2/h2f/526375688044574.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "新品上市"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h1b/hc2/523257961447454.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "新品上市"
+    },
+    {
+      "name": "PAMP 史努比營火 黃金條塊 999.9純金 5公克",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h97/ha5/538228782202910.jpg",
+      "link": "https://www.costco.com.tw/Jewelry-Gold/22K-24k-Gold/Precious-Metal-Bullion-and-Gold-Bars/PAMP-Peanuts-Campfire-Gold-Ingot-5-g/p/159845",
+      "category": "新品上市"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h15/h43/522083998007326.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "新品上市"
     },
     {
-      "name": "更多選擇",
+      "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hef/h99/422090958405662.jpg",
-      "link": "https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/Medicom-Vulcan-Nitrile-Gloves-150-Count-X-1-Box/p/158062",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hc7/hf1/523570015043614.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "新品上市"
     },
     {
@@ -408,13 +415,6 @@
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/hac/h55/523257626820638.jpg",
       "link": "https://www.costco.com.tw/Health-Beauty/Beauty-Skin-Care/Makeup-Beauty-Accessories/MegRhythm-Gentle-Steam-Eye-Mask-Fragrance-Set-New-Year-Limited-36-Pack/p/146980",
-      "category": "新品上市"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hc7/hf1/523570015043614.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "新品上市"
     },
     {
@@ -434,7 +434,7 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h3b/h74/526375676837918.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/ha7/he4/526007740923934.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "新品上市"
     },
@@ -446,23 +446,23 @@
       "category": "新品上市"
     },
     {
-      "name": "滿意寶寶 哆啦A夢輕巧褲 M號 216片",
+      "name": "更多選擇",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h91/ha8/507675169554462.jpg",
-      "link": "https://www.costco.com.tw/Household-Baby-Toys/Baby/Baby-Diapers-Wipes/MamyPoko-Doraemon-Diaper-Pants-Doraemon-Edition-Size-M-216-Piece/p/626085",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hef/h99/422090958405662.jpg",
+      "link": "https://www.costco.com.tw/Sports-Lifestyle/Automotive/Automotive/Medicom-Vulcan-Nitrile-Gloves-150-Count-X-1-Box/p/158062",
       "category": "新品上市"
     },
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h0d/hc6/523257388597278.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h1b/h98/538228786298910.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "新品上市"
     },
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/ha7/he4/526007740923934.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h3b/h74/526375676837918.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "新品上市"
     },
@@ -476,49 +476,35 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/ha0/h61/524431841329182.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "新品上市"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h1d/hd9/504582998884382.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "新品上市"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hca/ha2/520916837662750.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "新品上市"
-    },
-    {
-      "name": "翠菓子 珍珠奶茶風味脆皮杏仁 25公克 / 包 X 20包",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h0c/h77/526007855218718.jpg",
-      "link": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Trygoodz-Bubble-Tea-Flavored-Crunchy-Almonds-25-g-X-20-Pack/p/888666",
-      "category": "新品上市"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h1b/h98/538228786298910.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "新品上市"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hea/ha8/523258217463838.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "新品上市"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/ha2/h0e/526007672799262.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "新品上市"
+    },
+    {
+      "name": "滿意寶寶 哆啦A夢輕巧褲 M號 216片",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h91/ha8/507675169554462.jpg",
+      "link": "https://www.costco.com.tw/Household-Baby-Toys/Baby/Baby-Diapers-Wipes/MamyPoko-Doraemon-Diaper-Pants-Doraemon-Edition-Size-M-216-Piece/p/626085",
+      "category": "新品上市"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h38/hc6/524872979021854.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "新品上市"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h93/h6e/504581536579614.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "新品上市"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/ha0/h61/524431841329182.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "新品上市"
     },
@@ -532,7 +518,35 @@
     {
       "name": "速配限區隔日達",
       "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h9b/he1/527372032639006.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "新品上市"
+    },
+    {
+      "name": "翠菓子 珍珠奶茶風味脆皮杏仁 25公克 / 包 X 20包",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h0c/h77/526007855218718.jpg",
+      "link": "https://www.costco.com.tw/Food-Dining/Snacks/Nuts-Jerky/Trygoodz-Bubble-Tea-Flavored-Crunchy-Almonds-25-g-X-20-Pack/p/888666",
+      "category": "新品上市"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h1d/hd9/504582998884382.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "新品上市"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h74/h14/489268383219742.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "新品上市"
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hea/ha8/523258217463838.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "新品上市"
     },
@@ -546,21 +560,7 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h9b/he1/527372032639006.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "新品上市"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/hc8/h70/507674662076446.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "新品上市"
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hf6/h9f/526375987871774.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "新品上市"
     }
@@ -639,18 +639,18 @@
       "online_only": true
     },
     {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/hfb/hb8/167692325945374.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "限時優惠",
-      "online_only": true
-    },
-    {
       "name": "紅龍 冷凍紅燒牛肉麵 820公克 X 4入",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/he6/h7f/30573425491998.jpg",
       "link": "https://www.costco.com.tw/Food-Dining/Frozen-Fresh-Food/Frozen-Meals/Red-Dragon-Frozen-Braised-Beef-Noodle-820-g-X-4-Pack/p/91855",
+      "category": "限時優惠",
+      "online_only": true
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hfb/hb8/167692325945374.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "限時優惠",
       "online_only": true
     },
@@ -697,6 +697,14 @@
     {
       "name": "速配限區隔日達",
       "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h1e/h6e/115904727908382.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "限時優惠",
+      "online_only": true
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h60/h60/396189517348894.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "限時優惠",
@@ -706,14 +714,6 @@
       "name": "速配限區隔日達",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h2a/he2/240433624743966.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "限時優惠",
-      "online_only": true
-    },
-    {
-      "name": "速配限區隔日達",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h1e/h6e/115904727908382.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "限時優惠",
       "online_only": true
@@ -735,14 +735,6 @@
       "online_only": true
     },
     {
-      "name": "威德 益生菌睡前專用 3公克 X 60包",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/ha9/h26/383295735332894.jpg",
-      "link": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/WEIDER-Probiotics-Sleep-Support-3-g-X-60-Pack/p/242036",
-      "category": "限時優惠",
-      "online_only": true
-    },
-    {
       "name": "速配限區隔日達",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h16/h99/397423338651678.jpg",
@@ -751,10 +743,10 @@
       "online_only": true
     },
     {
-      "name": "汪喵星球 寵物骰子牛凍乾零食 348公克",
+      "name": "威德 益生菌睡前專用 3公克 X 60包",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h6c/h0c/350052589830174.jpg",
-      "link": "https://www.costco.com.tw/Household-Baby-Toys/Pet-Supplies/Pet-Treats-Health/DogCatStar-Beef-Freeze-Dried-Treats-for-Dogs-and-Cats-348-g/p/151524",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/ha9/h26/383295735332894.jpg",
+      "link": "https://www.costco.com.tw/Health-Beauty/Supplements/Supplements-Digestive-Support/WEIDER-Probiotics-Sleep-Support-3-g-X-60-Pack/p/242036",
       "category": "限時優惠",
       "online_only": true
     },
@@ -783,6 +775,14 @@
       "online_only": true
     },
     {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h7c/h8a/326879498731550.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "限時優惠",
+      "online_only": true
+    },
+    {
       "name": "IRIS OHYAMA 超靜音小型碎紙機 P6HCS",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h4d/h1e/366001576738846.jpg",
@@ -793,16 +793,8 @@
     {
       "name": "速配限區隔日達",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h7c/h8a/326879498731550.jpg",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/he0/h74/382254193475614.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
-      "category": "限時優惠",
-      "online_only": true
-    },
-    {
-      "name": "3M 極淨便捷替換濾心兩入組",
-      "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/h7b/h29/187326797709342.jpg",
-      "link": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Filtration/3M-Filtrete-Filter-2PCS/p/96381",
       "category": "限時優惠",
       "online_only": true
     },
@@ -815,10 +807,10 @@
       "online_only": true
     },
     {
-      "name": "速配限區隔日達",
+      "name": "3M 極淨便捷替換濾心兩入組",
       "price": null,
-      "image": "https://www.costco.com.tw/medias/sys_master/images/he0/h74/382254193475614.jpg",
-      "link": "https://www.costco.com.tw/c/QuickShip",
+      "image": "https://www.costco.com.tw/medias/sys_master/images/h7b/h29/187326797709342.jpg",
+      "link": "https://www.costco.com.tw/Furniture-Kitchen/Kitchen-Dining/Water-Filtration/3M-Filtrete-Filter-2PCS/p/96381",
       "category": "限時優惠",
       "online_only": true
     },
@@ -842,6 +834,14 @@
       "name": "速配限區隔日達",
       "price": null,
       "image": "https://www.costco.com.tw/medias/sys_master/images/h20/h1a/434799001403422.jpg",
+      "link": "https://www.costco.com.tw/c/QuickShip",
+      "category": "限時優惠",
+      "online_only": true
+    },
+    {
+      "name": "速配限區隔日達",
+      "price": null,
+      "image": "https://www.costco.com.tw/medias/sys_master/images/hba/he7/260838176423966.jpg",
       "link": "https://www.costco.com.tw/c/QuickShip",
       "category": "限時優惠",
       "online_only": true
